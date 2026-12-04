@@ -14,6 +14,7 @@ STATIC_PATHS = ["extra", "images"]
 EXTRA_PATH_METADATA = {
     "extra/CNAME": {"path": "CNAME"},
     "extra/flexible_automatic_tpbt.pdf": {"path": "static/flexible_automatic_tpbt.pdf"},
+    "extra/typed_choice_sequence.pdf": {"path": "static/typed_choice_sequence.pdf"},
     "extra/favicon.png": {"path": "favicon.png"},
 }
 
